@@ -1,0 +1,20 @@
+{
+  "name": "libnmap",
+  "package": "python-libnmap",
+  "version": "1.0.0",
+  "title": "مكتبة libnmap للغة APL",
+  "description": "مكتبة libnmap للغة APL. كلمات عربية للغة APL تلف حزمة libnmap.",
+  "entry": "libnmap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-libnmap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libnmap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libnmap"
+}
